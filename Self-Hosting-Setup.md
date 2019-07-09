@@ -1,0 +1,11 @@
+### Steps
+* Install self host chrome extension.
+* (Optional) White-list your git server domains in the extension tab for this extension.
+* Click on this extension icon top right and open options.
+* Add your git server to the list by typing in the domain name and type.
+* Open a repository in the server
+  * repository must have issues enabled for kanban to be enabled
+* Click on the kanban tab
+* click on the settings menu button on the left
+  * setup your kanban labels in order
+
