@@ -1,5 +1,5 @@
 ### Steps
-* Install self host chrome extension.
+* Install [self host chrome extension](https://chrome.google.com/webstore/detail/ambmbdjjhloinbjadfgfmenihmfmahmk).
 * (Optional) White-list your git server domains in the extension tab for this extension.
 * Click on this extension icon top right and open options.
 * Add your git server to the list by typing in the domain name and type.
